@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:31:13.354Z",
+  "generatedAt": "2026-12-18T08:23:45.436Z",
   "year": 2026,
   "coverageNote": "平台动作雷达覆盖淘宝、京东、美团、拼多多的官方公告、开放平台、规则中心、App 版本与行业报道，并增加微信公众号文章的公开索引检索。公众号检索仅作为线索发现渠道，不代表账号身份或文章内容已获官方核验；自动发现记录需回查原文；Google News RSS 链接是跳转页，不能标注为原文直链。公开索引有覆盖限制，不能保证覆盖所有公众号、商家后台、私域或灰度发布内容。",
   "sourceDirectory": [
@@ -96,17 +96,17 @@
   ],
   "sourceHealth": {
     "queries": 32,
-    "healthy": 18,
-    "failed": 14,
+    "healthy": 32,
+    "failed": 0,
     "newlyFound": 2,
-    "archivedItems": 134,
+    "archivedItems": 135,
     "jdOfficialNotices": 2,
     "jdOfficialStatus": "ok",
     "meituanRuleNotices": 0,
     "meituanRulesStatus": "ok",
     "byPlatform": {
       "淘宝": 33,
-      "京东": 41,
+      "京东": 42,
       "美团": 26,
       "拼多多": 34
     }
@@ -206,6 +206,18 @@
       "query": "京东 App 更新版本 新功能 购物 订单 AI 2026",
       "actionType": "平台规则/费用",
       "sourceType": "公开检索",
+      "status": "自动发现·待核验（Google News 跳转链接，非原文直链）"
+    },
+    {
+      "title": "尊敬的商家： - 京东规则中心",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MSEs0Sm4zc2ltSml0bHExRk5JMHdRbzlUWVNqR0dCVmlySUo0TnBpb0w1clR3eGVrVThHT050SjVnXzAtT1c5OHkxODlxQ2Z5akk5N0VFWTBlbkJBMjVvS3I4bnY1M2lsZ1B3Z2hGNDEwWFdCWXpJOQ?oc=5",
+      "publishedAt": "2026-11-25",
+      "summary": "尊敬的商家： &nbsp;&nbsp; 京东规则中心",
+      "source": "京东规则中心",
+      "platform": "京东",
+      "query": "site:rule.jd.com OR site:jd.com 京东 商家规则 费用 佣金 政策调整 2026",
+      "actionType": "商家经营工具",
+      "sourceType": "官方检索",
       "status": "自动发现·待核验（Google News 跳转链接，非原文直链）"
     },
     {
