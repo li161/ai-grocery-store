@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-25T10:28:00.181Z",
+  "generatedAt": "2026-12-25T18:42:19.681Z",
   "window": "7d",
   "summary": {
     "feeds": 147,
-    "healthy": 146,
-    "failed": 1,
-    "rawCandidates": 355,
+    "healthy": 147,
+    "failed": 0,
+    "rawCandidates": 334,
     "accepted": 160
   },
   "sources": [
-    {
-      "name": "OpenAI News RSS · direct",
-      "lane": "AI 导购",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 60,
-      "checkedAt": "2026-12-25T10:27:56.497Z"
-    },
     {
       "name": "Target Corporate RSS · direct",
       "lane": "零售运营",
       "sourceType": "官方",
       "status": "ok",
       "items": 12,
-      "checkedAt": "2026-12-25T10:27:56.499Z"
+      "checkedAt": "2026-12-25T18:42:15.828Z"
+    },
+    {
+      "name": "OpenAI News RSS · direct",
+      "lane": "AI 导购",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 60,
+      "checkedAt": "2026-12-25T18:42:15.826Z"
     },
     {
       "name": "Google AI RSS · direct",
@@ -31,7 +31,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-25T10:27:56.498Z"
+      "checkedAt": "2026-12-25T18:42:15.827Z"
     },
     {
       "name": "Amazon AI · 2026-12-22~2026-12-25",
@@ -39,15 +39,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.501Z"
-    },
-    {
-      "name": "AI Shopping · 2026-12-22~2026-12-25",
-      "lane": "AI 导购",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 16,
-      "checkedAt": "2026-12-25T10:27:56.487Z"
+      "checkedAt": "2026-12-25T18:42:15.832Z"
     },
     {
       "name": "China Retail AI · 2026-12-22~2026-12-25",
@@ -55,7 +47,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:56.500Z"
+      "checkedAt": "2026-12-25T18:42:15.830Z"
+    },
+    {
+      "name": "Agentic Commerce · 2026-12-22~2026-12-25",
+      "lane": "Agentic Commerce",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 19,
+      "checkedAt": "2026-12-25T18:42:15.831Z"
+    },
+    {
+      "name": "AI Shopping · 2026-12-22~2026-12-25",
+      "lane": "AI 导购",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 18,
+      "checkedAt": "2026-12-25T18:42:15.809Z"
     },
     {
       "name": "Google Commerce · 2026-12-22~2026-12-25",
@@ -63,15 +71,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:56.612Z"
-    },
-    {
-      "name": "OpenAI Shopping · 2026-12-22~2026-12-25",
-      "lane": "AI 导购",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:56.624Z"
+      "checkedAt": "2026-12-25T18:42:15.933Z"
     },
     {
       "name": "Alibaba Qwen · 2026-12-22~2026-12-25",
@@ -79,23 +79,23 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.693Z"
+      "checkedAt": "2026-12-25T18:42:15.967Z"
     },
     {
-      "name": "Agentic Commerce · 2026-12-22~2026-12-25",
-      "lane": "Agentic Commerce",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 17,
-      "checkedAt": "2026-12-25T10:27:56.500Z"
-    },
-    {
-      "name": "JD AI Retail · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
+      "name": "OpenAI Shopping · 2026-12-22~2026-12-25",
+      "lane": "AI 导购",
       "sourceType": "官方",
       "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.780Z"
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:15.950Z"
+    },
+    {
+      "name": "Retail AI · 2026-12-22~2026-12-25",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 42,
+      "checkedAt": "2026-12-25T18:42:15.829Z"
     },
     {
       "name": "Walmart AI · 2026-12-22~2026-12-25",
@@ -103,31 +103,23 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.765Z"
+      "checkedAt": "2026-12-25T18:42:16.031Z"
     },
     {
-      "name": "Retail AI · 2026-12-22~2026-12-25",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
+      "name": "JD AI Retail · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "官方",
       "status": "ok",
-      "items": 38,
-      "checkedAt": "2026-12-25T10:27:56.499Z"
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:16.090Z"
     },
     {
       "name": "Retail Dive AI · 2026-12-22~2026-12-25",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 6,
-      "checkedAt": "2026-12-25T10:27:56.800Z"
-    },
-    {
-      "name": "Retail AI China · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:56.814Z"
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:16.093Z"
     },
     {
       "name": "Retail Dive Commerce · 2026-12-22~2026-12-25",
@@ -135,7 +127,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.855Z"
+      "checkedAt": "2026-12-25T18:42:16.145Z"
     },
     {
       "name": "Modern Retail · 2026-12-22~2026-12-25",
@@ -143,7 +135,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.866Z"
+      "checkedAt": "2026-12-25T18:42:16.167Z"
     },
     {
       "name": "Retail Brew · 2026-12-22~2026-12-25",
@@ -151,23 +143,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:56.919Z"
+      "checkedAt": "2026-12-25T18:42:16.195Z"
+    },
+    {
+      "name": "Retail AI China · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:16.139Z"
     },
     {
       "name": "Grocery AI · 2026-12-22~2026-12-25",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 11,
-      "checkedAt": "2026-12-25T10:27:56.801Z"
-    },
-    {
-      "name": "NRF Retail · 2026-12-22~2026-12-25",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 22,
-      "checkedAt": "2026-12-25T10:27:56.942Z"
+      "items": 13,
+      "checkedAt": "2026-12-25T18:42:16.107Z"
     },
     {
       "name": "Chain Store Age · 2026-12-22~2026-12-25",
@@ -175,7 +167,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 26,
-      "checkedAt": "2026-12-25T10:27:56.922Z"
+      "checkedAt": "2026-12-25T18:42:16.206Z"
     },
     {
       "name": "Grocery Dive · 2026-12-22~2026-12-25",
@@ -183,7 +175,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 6,
-      "checkedAt": "2026-12-25T10:27:56.978Z"
+      "checkedAt": "2026-12-25T18:42:16.266Z"
+    },
+    {
+      "name": "NRF Retail · 2026-12-22~2026-12-25",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 22,
+      "checkedAt": "2026-12-25T18:42:16.248Z"
     },
     {
       "name": "Retail Personalization · 2026-12-22~2026-12-25",
@@ -191,7 +191,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.058Z"
+      "checkedAt": "2026-12-25T18:42:16.347Z"
     },
     {
       "name": "Retail Pricing · 2026-12-22~2026-12-25",
@@ -199,23 +199,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 3,
-      "checkedAt": "2026-12-25T10:27:57.031Z"
-    },
-    {
-      "name": "Retail Loss Prevention · 2026-12-22~2026-12-25",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:57.025Z"
-    },
-    {
-      "name": "Instacart AI · 2026-12-22~2026-12-25",
-      "lane": "AI 导购",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.146Z"
+      "checkedAt": "2026-12-25T18:42:16.346Z"
     },
     {
       "name": "Shopify AI · 2026-12-22~2026-12-25",
@@ -223,7 +207,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.145Z"
+      "checkedAt": "2026-12-25T18:42:16.438Z"
+    },
+    {
+      "name": "Instacart AI · 2026-12-22~2026-12-25",
+      "lane": "AI 导购",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:16.440Z"
     },
     {
       "name": "Supply Chain AI · 2026-12-22~2026-12-25",
@@ -231,7 +223,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-25T10:27:57.020Z"
+      "checkedAt": "2026-12-25T18:42:16.340Z"
     },
     {
       "name": "Kroger AI · 2026-12-22~2026-12-25",
@@ -239,15 +231,23 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.185Z"
+      "checkedAt": "2026-12-25T18:42:16.521Z"
+    },
+    {
+      "name": "Retail Loss Prevention · 2026-12-22~2026-12-25",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:16.346Z"
     },
     {
       "name": "Agent Checkout · 2026-12-22~2026-12-25",
       "lane": "Agentic Commerce",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 18,
-      "checkedAt": "2026-12-25T10:27:57.119Z"
+      "items": 19,
+      "checkedAt": "2026-12-25T18:42:16.426Z"
     },
     {
       "name": "Carrefour AI · 2026-12-22~2026-12-25",
@@ -255,7 +255,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.224Z"
+      "checkedAt": "2026-12-25T18:42:16.537Z"
     },
     {
       "name": "Tesco AI · 2026-12-22~2026-12-25",
@@ -263,7 +263,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.254Z"
+      "checkedAt": "2026-12-25T18:42:16.580Z"
     },
     {
       "name": "Amazon Marketplace · 2026-12-22~2026-12-25",
@@ -271,15 +271,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.292Z"
-    },
-    {
-      "name": "JD Retail AI · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:57.308Z"
+      "checkedAt": "2026-12-25T18:42:16.601Z"
     },
     {
       "name": "Alibaba Retail AI · 2026-12-22~2026-12-25",
@@ -287,15 +279,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:57.294Z"
-    },
-    {
-      "name": "Pinduoduo AI · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.347Z"
+      "checkedAt": "2026-12-25T18:42:16.609Z"
     },
     {
       "name": "Meituan Retail AI · 2026-12-22~2026-12-25",
@@ -303,15 +287,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 5,
-      "checkedAt": "2026-12-25T10:27:57.343Z"
+      "checkedAt": "2026-12-25T18:42:16.675Z"
     },
     {
-      "name": "China Store Tech · 2026-12-22~2026-12-25",
+      "name": "Pinduoduo AI · 2026-12-22~2026-12-25",
       "lane": "中国零售",
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.386Z"
+      "checkedAt": "2026-12-25T18:42:16.688Z"
     },
     {
       "name": "China Supermarket AI · 2026-12-22~2026-12-25",
@@ -319,15 +303,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:57.358Z"
+      "checkedAt": "2026-12-25T18:42:16.706Z"
     },
     {
-      "name": "京东官方 AI 零售 · 2026-12-22~2026-12-25",
+      "name": "China Store Tech · 2026-12-22~2026-12-25",
       "lane": "中国零售",
-      "sourceType": "官方",
+      "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.409Z"
+      "checkedAt": "2026-12-25T18:42:16.741Z"
     },
     {
       "name": "京东物流与供应链 AI · 2026-12-22~2026-12-25",
@@ -335,23 +319,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.454Z"
+      "checkedAt": "2026-12-25T18:42:16.758Z"
+    },
+    {
+      "name": "JD Retail AI · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:16.648Z"
+    },
+    {
+      "name": "京东官方 AI 零售 · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:16.755Z"
     },
     {
       "name": "淘宝天猫 AI 经营 · 2026-12-22~2026-12-25",
       "lane": "中国零售",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.493Z"
-    },
-    {
-      "name": "阿里千问淘宝购物 · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.508Z"
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:16.782Z"
     },
     {
       "name": "拼多多官方与商家技术 · 2026-12-22~2026-12-25",
@@ -359,7 +351,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.522Z"
+      "checkedAt": "2026-12-25T18:42:16.869Z"
+    },
+    {
+      "name": "阿里千问淘宝购物 · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:16.868Z"
     },
     {
       "name": "拼多多商家运营与推荐 · 2026-12-22~2026-12-25",
@@ -367,23 +367,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.529Z"
-    },
-    {
-      "name": "中国即时零售 AI · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.561Z"
-    },
-    {
-      "name": "中国电商平台公告 · 2026-12-22~2026-12-25",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 4,
-      "checkedAt": "2026-12-25T10:27:57.557Z"
+      "checkedAt": "2026-12-25T18:42:16.906Z"
     },
     {
       "name": "中国电商 AI 媒体 · 2026-12-22~2026-12-25",
@@ -391,15 +375,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.589Z"
+      "checkedAt": "2026-12-25T18:42:16.925Z"
+    },
+    {
+      "name": "中国即时零售 AI · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:16.916Z"
+    },
+    {
+      "name": "中国电商平台公告 · 2026-12-22~2026-12-25",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:16.906Z"
     },
     {
       "name": "中国零售科技媒体 · 2026-12-22~2026-12-25",
       "lane": "中国零售",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 3,
-      "checkedAt": "2026-12-25T10:27:57.618Z"
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:16.940Z"
     },
     {
       "name": "Retail AI Results · 2026-12-22~2026-12-25",
@@ -407,7 +407,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.673Z"
+      "checkedAt": "2026-12-25T18:42:17.036Z"
+    },
+    {
+      "name": "Retail AI Investment · 2026-12-22~2026-12-25",
+      "lane": "平台博弈",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 9,
+      "checkedAt": "2026-12-25T18:42:16.964Z"
     },
     {
       "name": "China Retail AI · 2026-12-19~2026-12-22",
@@ -415,23 +423,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.719Z"
-    },
-    {
-      "name": "AI Shopping · 2026-12-19~2026-12-22",
-      "lane": "AI 导购",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 21,
-      "checkedAt": "2026-12-25T10:27:57.680Z"
-    },
-    {
-      "name": "Retail AI Investment · 2026-12-22~2026-12-25",
-      "lane": "平台博弈",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 10,
-      "checkedAt": "2026-12-25T10:27:57.665Z"
+      "checkedAt": "2026-12-25T18:42:17.082Z"
     },
     {
       "name": "Amazon AI · 2026-12-19~2026-12-22",
@@ -439,23 +431,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.749Z"
+      "checkedAt": "2026-12-25T18:42:17.111Z"
     },
     {
-      "name": "Agentic Commerce · 2026-12-19~2026-12-22",
-      "lane": "Agentic Commerce",
+      "name": "AI Shopping · 2026-12-19~2026-12-22",
+      "lane": "AI 导购",
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 21,
-      "checkedAt": "2026-12-25T10:27:57.747Z"
-    },
-    {
-      "name": "Retail AI · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 46,
-      "checkedAt": "2026-12-25T10:27:57.699Z"
+      "checkedAt": "2026-12-25T18:42:17.057Z"
     },
     {
       "name": "Google Commerce · 2026-12-19~2026-12-22",
@@ -463,7 +447,23 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:57.799Z"
+      "checkedAt": "2026-12-25T18:42:17.139Z"
+    },
+    {
+      "name": "Agentic Commerce · 2026-12-19~2026-12-22",
+      "lane": "Agentic Commerce",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 20,
+      "checkedAt": "2026-12-25T18:42:17.089Z"
+    },
+    {
+      "name": "Retail AI · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 46,
+      "checkedAt": "2026-12-25T18:42:17.061Z"
     },
     {
       "name": "OpenAI Shopping · 2026-12-19~2026-12-22",
@@ -471,23 +471,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:57.856Z"
-    },
-    {
-      "name": "Alibaba Qwen · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.896Z"
-    },
-    {
-      "name": "JD AI Retail · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.913Z"
+      "checkedAt": "2026-12-25T18:42:17.217Z"
     },
     {
       "name": "Walmart AI · 2026-12-19~2026-12-22",
@@ -495,23 +479,31 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.907Z"
+      "checkedAt": "2026-12-25T18:42:17.268Z"
     },
     {
-      "name": "Retail Dive Commerce · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
+      "name": "JD AI Retail · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.988Z"
+      "checkedAt": "2026-12-25T18:42:17.284Z"
+    },
+    {
+      "name": "Alibaba Qwen · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.254Z"
     },
     {
       "name": "Retail Dive AI · 2026-12-19~2026-12-22",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 3,
-      "checkedAt": "2026-12-25T10:27:57.915Z"
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:17.295Z"
     },
     {
       "name": "Retail AI China · 2026-12-19~2026-12-22",
@@ -519,7 +511,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:57.984Z"
+      "checkedAt": "2026-12-25T18:42:17.338Z"
+    },
+    {
+      "name": "Retail Dive Commerce · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.386Z"
     },
     {
       "name": "Modern Retail · 2026-12-19~2026-12-22",
@@ -527,31 +527,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.025Z"
-    },
-    {
-      "name": "Chain Store Age · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 14,
-      "checkedAt": "2026-12-25T10:27:58.057Z"
-    },
-    {
-      "name": "Grocery AI · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 11,
-      "checkedAt": "2026-12-25T10:27:57.948Z"
-    },
-    {
-      "name": "NRF Retail · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.082Z"
+      "checkedAt": "2026-12-25T18:42:17.386Z"
     },
     {
       "name": "Retail Brew · 2026-12-19~2026-12-22",
@@ -559,7 +535,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:58.046Z"
+      "checkedAt": "2026-12-25T18:42:17.412Z"
+    },
+    {
+      "name": "Grocery AI · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 11,
+      "checkedAt": "2026-12-25T18:42:17.308Z"
+    },
+    {
+      "name": "NRF Retail · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.450Z"
+    },
+    {
+      "name": "Chain Store Age · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 11,
+      "checkedAt": "2026-12-25T18:42:17.434Z"
     },
     {
       "name": "Grocery Dive · 2026-12-19~2026-12-22",
@@ -567,7 +567,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 4,
-      "checkedAt": "2026-12-25T10:27:58.122Z"
+      "checkedAt": "2026-12-25T18:42:17.518Z"
     },
     {
       "name": "Retail Pricing · 2026-12-19~2026-12-22",
@@ -575,15 +575,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.173Z"
+      "checkedAt": "2026-12-25T18:42:17.558Z"
     },
     {
-      "name": "Instacart AI · 2026-12-19~2026-12-22",
+      "name": "Retail Personalization · 2026-12-19~2026-12-22",
       "lane": "AI 导购",
-      "sourceType": "官方",
+      "sourceType": "行业媒体",
       "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.243Z"
+      "items": 2,
+      "checkedAt": "2026-12-25T18:42:17.574Z"
     },
     {
       "name": "Shopify AI · 2026-12-19~2026-12-22",
@@ -591,23 +591,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.242Z"
+      "checkedAt": "2026-12-25T18:42:17.638Z"
     },
     {
-      "name": "Kroger AI · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
+      "name": "Instacart AI · 2026-12-19~2026-12-22",
+      "lane": "AI 导购",
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.292Z"
-    },
-    {
-      "name": "Supply Chain AI · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 8,
-      "checkedAt": "2026-12-25T10:27:58.130Z"
+      "checkedAt": "2026-12-25T18:42:17.642Z"
     },
     {
       "name": "Retail Loss Prevention · 2026-12-19~2026-12-22",
@@ -615,16 +607,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:58.171Z"
+      "checkedAt": "2026-12-25T18:42:17.552Z"
     },
     {
-      "name": "Retail Personalization · 2026-12-19~2026-12-22",
-      "lane": "AI 导购",
+      "name": "Supply Chain AI · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
       "sourceType": "行业媒体",
-      "status": "error",
+      "status": "ok",
+      "items": 11,
+      "checkedAt": "2026-12-25T18:42:17.550Z"
+    },
+    {
+      "name": "Agent Checkout · 2026-12-19~2026-12-22",
+      "lane": "Agentic Commerce",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 16,
+      "checkedAt": "2026-12-25T18:42:17.621Z"
+    },
+    {
+      "name": "Kroger AI · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "官方",
+      "status": "ok",
       "items": 0,
-      "error": "HTTP 429",
-      "checkedAt": "2026-12-25T10:27:58.230Z"
+      "checkedAt": "2026-12-25T18:42:17.709Z"
     },
     {
       "name": "Carrefour AI · 2026-12-19~2026-12-22",
@@ -632,23 +639,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.370Z"
-    },
-    {
-      "name": "Agent Checkout · 2026-12-19~2026-12-22",
-      "lane": "Agentic Commerce",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 17,
-      "checkedAt": "2026-12-25T10:27:58.236Z"
-    },
-    {
-      "name": "Tesco AI · 2026-12-19~2026-12-22",
-      "lane": "零售运营",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.386Z"
+      "checkedAt": "2026-12-25T18:42:17.762Z"
     },
     {
       "name": "Amazon Marketplace · 2026-12-19~2026-12-22",
@@ -656,7 +647,23 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.398Z"
+      "checkedAt": "2026-12-25T18:42:17.790Z"
+    },
+    {
+      "name": "Tesco AI · 2026-12-19~2026-12-22",
+      "lane": "零售运营",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.772Z"
+    },
+    {
+      "name": "JD Retail AI · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:17.835Z"
     },
     {
       "name": "Alibaba Retail AI · 2026-12-19~2026-12-22",
@@ -664,47 +671,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:58.434Z"
-    },
-    {
-      "name": "JD Retail AI · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 2,
-      "checkedAt": "2026-12-25T10:27:58.435Z"
+      "checkedAt": "2026-12-25T18:42:17.803Z"
     },
     {
       "name": "Meituan Retail AI · 2026-12-19~2026-12-22",
       "lane": "中国零售",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 6,
-      "checkedAt": "2026-12-25T10:27:58.436Z"
-    },
-    {
-      "name": "China Store Tech · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.514Z"
-    },
-    {
-      "name": "China Supermarket AI · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.507Z"
-    },
-    {
-      "name": "京东官方 AI 零售 · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.531Z"
+      "items": 7,
+      "checkedAt": "2026-12-25T18:42:17.845Z"
     },
     {
       "name": "Pinduoduo AI · 2026-12-19~2026-12-22",
@@ -712,7 +687,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 3,
-      "checkedAt": "2026-12-25T10:27:58.477Z"
+      "checkedAt": "2026-12-25T18:42:17.866Z"
+    },
+    {
+      "name": "China Store Tech · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.916Z"
+    },
+    {
+      "name": "China Supermarket AI · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.887Z"
+    },
+    {
+      "name": "京东官方 AI 零售 · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:17.941Z"
     },
     {
       "name": "京东物流与供应链 AI · 2026-12-19~2026-12-22",
@@ -720,7 +719,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.539Z"
+      "checkedAt": "2026-12-25T18:42:17.952Z"
     },
     {
       "name": "阿里千问淘宝购物 · 2026-12-19~2026-12-22",
@@ -728,7 +727,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.604Z"
+      "checkedAt": "2026-12-25T18:42:18.013Z"
     },
     {
       "name": "淘宝天猫 AI 经营 · 2026-12-19~2026-12-22",
@@ -736,7 +735,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.603Z"
+      "checkedAt": "2026-12-25T18:42:18.012Z"
     },
     {
       "name": "拼多多商家运营与推荐 · 2026-12-19~2026-12-22",
@@ -744,15 +743,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.661Z"
-    },
-    {
-      "name": "中国电商 AI 媒体 · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.689Z"
+      "checkedAt": "2026-12-25T18:42:18.063Z"
     },
     {
       "name": "中国即时零售 AI · 2026-12-19~2026-12-22",
@@ -760,23 +751,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.688Z"
-    },
-    {
-      "name": "中国电商平台公告 · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:58.682Z"
-    },
-    {
-      "name": "中国零售科技媒体 · 2026-12-19~2026-12-22",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.697Z"
+      "checkedAt": "2026-12-25T18:42:18.082Z"
     },
     {
       "name": "拼多多官方与商家技术 · 2026-12-19~2026-12-22",
@@ -784,7 +759,31 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:58.614Z"
+      "checkedAt": "2026-12-25T18:42:18.044Z"
+    },
+    {
+      "name": "中国电商 AI 媒体 · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.103Z"
+    },
+    {
+      "name": "中国零售科技媒体 · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.105Z"
+    },
+    {
+      "name": "中国电商平台公告 · 2026-12-19~2026-12-22",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:18.082Z"
     },
     {
       "name": "Retail AI Results · 2026-12-19~2026-12-22",
@@ -792,15 +791,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.766Z"
-    },
-    {
-      "name": "China Retail AI · 2026-12-16~2026-12-19",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.853Z"
+      "checkedAt": "2026-12-25T18:42:18.181Z"
     },
     {
       "name": "Amazon AI · 2026-12-16~2026-12-19",
@@ -808,7 +799,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.866Z"
+      "checkedAt": "2026-12-25T18:42:18.276Z"
     },
     {
       "name": "Retail AI Investment · 2026-12-19~2026-12-22",
@@ -816,7 +807,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 11,
-      "checkedAt": "2026-12-25T10:27:58.761Z"
+      "checkedAt": "2026-12-25T18:42:18.175Z"
+    },
+    {
+      "name": "China Retail AI · 2026-12-16~2026-12-19",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.255Z"
+    },
+    {
+      "name": "AI Shopping · 2026-12-16~2026-12-19",
+      "lane": "AI 导购",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 13,
+      "checkedAt": "2026-12-25T18:42:18.223Z"
     },
     {
       "name": "Google Commerce · 2026-12-16~2026-12-19",
@@ -824,31 +831,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 12,
-      "checkedAt": "2026-12-25T10:27:58.875Z"
-    },
-    {
-      "name": "AI Shopping · 2026-12-16~2026-12-19",
-      "lane": "AI 导购",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 14,
-      "checkedAt": "2026-12-25T10:27:58.803Z"
+      "checkedAt": "2026-12-25T18:42:18.296Z"
     },
     {
       "name": "Agentic Commerce · 2026-12-16~2026-12-19",
       "lane": "Agentic Commerce",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 18,
-      "checkedAt": "2026-12-25T10:27:58.857Z"
-    },
-    {
-      "name": "Retail AI · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 48,
-      "checkedAt": "2026-12-25T10:27:58.852Z"
+      "items": 16,
+      "checkedAt": "2026-12-25T18:42:18.263Z"
     },
     {
       "name": "OpenAI Shopping · 2026-12-16~2026-12-19",
@@ -856,23 +847,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:58.956Z"
+      "checkedAt": "2026-12-25T18:42:18.401Z"
     },
     {
-      "name": "Alibaba Qwen · 2026-12-16~2026-12-19",
-      "lane": "中国零售",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.019Z"
-    },
-    {
-      "name": "Walmart AI · 2026-12-16~2026-12-19",
+      "name": "Retail AI · 2026-12-16~2026-12-19",
       "lane": "零售运营",
-      "sourceType": "官方",
+      "sourceType": "行业媒体",
       "status": "ok",
-      "items": 4,
-      "checkedAt": "2026-12-25T10:27:59.024Z"
+      "items": 46,
+      "checkedAt": "2026-12-25T18:42:18.242Z"
     },
     {
       "name": "JD AI Retail · 2026-12-16~2026-12-19",
@@ -880,15 +863,31 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.048Z"
+      "checkedAt": "2026-12-25T18:42:18.458Z"
+    },
+    {
+      "name": "Alibaba Qwen · 2026-12-16~2026-12-19",
+      "lane": "中国零售",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.445Z"
+    },
+    {
+      "name": "Walmart AI · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:18.448Z"
     },
     {
       "name": "Retail Dive AI · 2026-12-16~2026-12-19",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 2,
-      "checkedAt": "2026-12-25T10:27:59.048Z"
+      "items": 4,
+      "checkedAt": "2026-12-25T18:42:18.466Z"
     },
     {
       "name": "Retail AI China · 2026-12-16~2026-12-19",
@@ -896,15 +895,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.073Z"
-    },
-    {
-      "name": "Retail Dive Commerce · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:59.131Z"
+      "checkedAt": "2026-12-25T18:42:18.483Z"
     },
     {
       "name": "Modern Retail · 2026-12-16~2026-12-19",
@@ -912,39 +903,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:59.132Z"
+      "checkedAt": "2026-12-25T18:42:18.564Z"
     },
     {
-      "name": "Retail Brew · 2026-12-16~2026-12-19",
+      "name": "Retail Dive Commerce · 2026-12-16~2026-12-19",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 3,
-      "checkedAt": "2026-12-25T10:27:59.155Z"
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:18.546Z"
     },
     {
       "name": "Grocery AI · 2026-12-16~2026-12-19",
       "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 11,
-      "checkedAt": "2026-12-25T10:27:59.066Z"
-    },
-    {
-      "name": "NRF Retail · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 3,
-      "checkedAt": "2026-12-25T10:27:59.197Z"
-    },
-    {
-      "name": "Grocery Dive · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 9,
-      "checkedAt": "2026-12-25T10:27:59.244Z"
+      "items": 10,
+      "checkedAt": "2026-12-25T18:42:18.469Z"
     },
     {
       "name": "Chain Store Age · 2026-12-16~2026-12-19",
@@ -952,23 +927,31 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 16,
-      "checkedAt": "2026-12-25T10:27:59.194Z"
+      "checkedAt": "2026-12-25T18:42:18.607Z"
     },
     {
-      "name": "Retail Personalization · 2026-12-16~2026-12-19",
-      "lane": "AI 导购",
+      "name": "NRF Retail · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.306Z"
+      "items": 3,
+      "checkedAt": "2026-12-25T18:42:18.630Z"
     },
     {
-      "name": "Shopify AI · 2026-12-16~2026-12-19",
-      "lane": "AI 导购",
-      "sourceType": "官方",
+      "name": "Grocery Dive · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
       "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.359Z"
+      "items": 9,
+      "checkedAt": "2026-12-25T18:42:18.636Z"
+    },
+    {
+      "name": "Retail Brew · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 3,
+      "checkedAt": "2026-12-25T18:42:18.606Z"
     },
     {
       "name": "Retail Pricing · 2026-12-16~2026-12-19",
@@ -976,23 +959,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 4,
-      "checkedAt": "2026-12-25T10:27:59.297Z"
+      "checkedAt": "2026-12-25T18:42:18.734Z"
     },
     {
-      "name": "Instacart AI · 2026-12-16~2026-12-19",
+      "name": "Retail Personalization · 2026-12-16~2026-12-19",
       "lane": "AI 导购",
-      "sourceType": "官方",
+      "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.413Z"
-    },
-    {
-      "name": "Kroger AI · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "官方",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.415Z"
+      "checkedAt": "2026-12-25T18:42:18.770Z"
     },
     {
       "name": "Retail Loss Prevention · 2026-12-16~2026-12-19",
@@ -1000,23 +975,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.290Z"
+      "checkedAt": "2026-12-25T18:42:18.731Z"
     },
     {
-      "name": "Supply Chain AI · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 26,
-      "checkedAt": "2026-12-25T10:27:59.254Z"
-    },
-    {
-      "name": "Carrefour AI · 2026-12-16~2026-12-19",
-      "lane": "零售运营",
+      "name": "Instacart AI · 2026-12-16~2026-12-19",
+      "lane": "AI 导购",
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.475Z"
+      "checkedAt": "2026-12-25T18:42:18.834Z"
+    },
+    {
+      "name": "Shopify AI · 2026-12-16~2026-12-19",
+      "lane": "AI 导购",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.813Z"
     },
     {
       "name": "Agent Checkout · 2026-12-16~2026-12-19",
@@ -1024,7 +999,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-25T10:27:59.347Z"
+      "checkedAt": "2026-12-25T18:42:18.797Z"
+    },
+    {
+      "name": "Supply Chain AI · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 25,
+      "checkedAt": "2026-12-25T18:42:18.688Z"
+    },
+    {
+      "name": "Kroger AI · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:18.926Z"
     },
     {
       "name": "Tesco AI · 2026-12-16~2026-12-19",
@@ -1032,23 +1023,15 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.503Z"
+      "checkedAt": "2026-12-25T18:42:18.959Z"
     },
     {
-      "name": "Amazon Marketplace · 2026-12-16~2026-12-19",
-      "lane": "AI 导购",
+      "name": "Carrefour AI · 2026-12-16~2026-12-19",
+      "lane": "零售运营",
       "sourceType": "官方",
       "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:59.505Z"
-    },
-    {
-      "name": "JD Retail AI · 2026-12-16~2026-12-19",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.570Z"
+      "checkedAt": "2026-12-25T18:42:18.947Z"
     },
     {
       "name": "Alibaba Retail AI · 2026-12-16~2026-12-19",
@@ -1056,7 +1039,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 1,
-      "checkedAt": "2026-12-25T10:27:59.561Z"
+      "checkedAt": "2026-12-25T18:42:18.998Z"
+    },
+    {
+      "name": "JD Retail AI · 2026-12-16~2026-12-19",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:19.006Z"
+    },
+    {
+      "name": "Amazon Marketplace · 2026-12-16~2026-12-19",
+      "lane": "AI 导购",
+      "sourceType": "官方",
+      "status": "ok",
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:18.997Z"
     },
     {
       "name": "Meituan Retail AI · 2026-12-16~2026-12-19",
@@ -1064,23 +1063,15 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 6,
-      "checkedAt": "2026-12-25T10:27:59.581Z"
-    },
-    {
-      "name": "China Store Tech · 2026-12-16~2026-12-19",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.634Z"
+      "checkedAt": "2026-12-25T18:42:19.052Z"
     },
     {
       "name": "Pinduoduo AI · 2026-12-16~2026-12-19",
       "lane": "中国零售",
       "sourceType": "行业媒体",
       "status": "ok",
-      "items": 2,
-      "checkedAt": "2026-12-25T10:27:59.587Z"
+      "items": 1,
+      "checkedAt": "2026-12-25T18:42:19.073Z"
     },
     {
       "name": "China Supermarket AI · 2026-12-16~2026-12-19",
@@ -1088,7 +1079,23 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.631Z"
+      "checkedAt": "2026-12-25T18:42:19.096Z"
+    },
+    {
+      "name": "China Store Tech · 2026-12-16~2026-12-19",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:19.120Z"
+    },
+    {
+      "name": "京东物流与供应链 AI · 2026-12-16~2026-12-19",
+      "lane": "中国零售",
+      "sourceType": "行业媒体",
+      "status": "ok",
+      "items": 0,
+      "checkedAt": "2026-12-25T18:42:19.166Z"
     },
     {
       "name": "京东官方 AI 零售 · 2026-12-16~2026-12-19",
@@ -1096,15 +1103,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.669Z"
-    },
-    {
-      "name": "京东物流与供应链 AI · 2026-12-16~2026-12-19",
-      "lane": "中国零售",
-      "sourceType": "行业媒体",
-      "status": "ok",
-      "items": 1,
-      "checkedAt": "2026-12-25T10:27:59.677Z"
+      "checkedAt": "2026-12-25T18:42:19.135Z"
     },
     {
       "name": "淘宝天猫 AI 经营 · 2026-12-16~2026-12-19",
@@ -1112,7 +1111,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.734Z"
+      "checkedAt": "2026-12-25T18:42:19.177Z"
     },
     {
       "name": "阿里千问淘宝购物 · 2026-12-16~2026-12-19",
@@ -1120,7 +1119,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.744Z"
+      "checkedAt": "2026-12-25T18:42:19.178Z"
     },
     {
       "name": "拼多多官方与商家技术 · 2026-12-16~2026-12-19",
@@ -1128,7 +1127,7 @@
       "sourceType": "官方",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.763Z"
+      "checkedAt": "2026-12-25T18:42:19.250Z"
     },
     {
       "name": "拼多多商家运营与推荐 · 2026-12-16~2026-12-19",
@@ -1136,7 +1135,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.782Z"
+      "checkedAt": "2026-12-25T18:42:19.273Z"
     },
     {
       "name": "中国即时零售 AI · 2026-12-16~2026-12-19",
@@ -1144,7 +1143,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.807Z"
+      "checkedAt": "2026-12-25T18:42:19.285Z"
     },
     {
       "name": "中国电商平台公告 · 2026-12-16~2026-12-19",
@@ -1152,7 +1151,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:59.786Z"
+      "checkedAt": "2026-12-25T18:42:19.280Z"
     },
     {
       "name": "中国电商 AI 媒体 · 2026-12-16~2026-12-19",
@@ -1160,7 +1159,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.848Z"
+      "checkedAt": "2026-12-25T18:42:19.332Z"
     },
     {
       "name": "中国零售科技媒体 · 2026-12-16~2026-12-19",
@@ -1168,7 +1167,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 2,
-      "checkedAt": "2026-12-25T10:27:59.881Z"
+      "checkedAt": "2026-12-25T18:42:19.351Z"
     },
     {
       "name": "Retail AI Results · 2026-12-16~2026-12-19",
@@ -1176,7 +1175,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 0,
-      "checkedAt": "2026-12-25T10:27:59.909Z"
+      "checkedAt": "2026-12-25T18:42:19.380Z"
     },
     {
       "name": "Retail AI Investment · 2026-12-16~2026-12-19",
@@ -1184,7 +1183,7 @@
       "sourceType": "行业媒体",
       "status": "ok",
       "items": 9,
-      "checkedAt": "2026-12-25T10:27:59.890Z"
+      "checkedAt": "2026-12-25T18:42:19.351Z"
     }
   ]
 }
