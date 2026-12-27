@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:44:33.406Z",
+  "generatedAt": "2026-12-27T08:56:20.732Z",
   "year": 2026,
   "coverageNote": "平台动作雷达覆盖淘宝、京东、美团、拼多多的官方公告、开放平台、规则中心、App 版本与行业报道，并增加微信公众号文章的公开索引检索。公众号检索仅作为线索发现渠道，不代表账号身份或文章内容已获官方核验；自动发现记录需回查原文；Google News RSS 链接是跳转页，不能标注为原文直链。公开索引有覆盖限制，不能保证覆盖所有公众号、商家后台、私域或灰度发布内容。",
   "sourceDirectory": [
@@ -95,23 +95,35 @@
     }
   ],
   "sourceHealth": {
-    "queries": 32,
-    "healthy": 31,
-    "failed": 1,
-    "newlyFound": 1,
-    "archivedItems": 140,
+    "queries": 128,
+    "healthy": 115,
+    "failed": 13,
+    "newlyFound": 17,
+    "archivedItems": 142,
     "jdOfficialNotices": 2,
     "jdOfficialStatus": "ok",
     "meituanRuleNotices": 0,
     "meituanRulesStatus": "ok",
     "byPlatform": {
-      "淘宝": 33,
-      "京东": 43,
+      "淘宝": 34,
+      "京东": 44,
       "美团": 27,
       "拼多多": 37
     }
   },
   "items": [
+    {
+      "title": "电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 零售 - 亿邦动力网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNE5wN01vbDhmTzMzajhndHdPZThSdnpzQzVKUWxBcm5pRloxZzFINldCOWhVR2lUVTU3VThrTXg0VWpmaXJYUDVsLWZ3VlhRdXl3OVBn?oc=5",
+      "publishedAt": "2026-12-26",
+      "summary": "电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 零售 &nbsp;&nbsp; 亿邦动力网",
+      "source": "亿邦动力网",
+      "platform": "京东",
+      "query": "京东 京麦 AI经营中心 AI专家团 商品信息分 商家大会 2026",
+      "actionType": "平台规则/费用",
+      "sourceType": "公开检索",
+      "status": "自动发现·待核验（Google News 跳转链接，非原文直链）"
+    },
     {
       "title": "电商周报：抖音双12品牌榜发布；拼多多元旦大促招商开启；“红美计划”升级 - 亿邦动力网",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPeU1rbTRMWnZjMTBBMDlwbHY5a2JTaXVxQlp5ZzBIcGM0RnJNYlVNYXRodng4MXF1RHUybUxXTWlONE5LaG5MNzhnMnlXbDJ5R1QwbWJR?oc=5",
@@ -1957,6 +1969,18 @@
       "query": "site:rules-center.meituan.com 商户规则 公告 履约 品质 违规 2026",
       "actionType": "商家经营工具",
       "sourceType": "官方检索",
+      "status": "自动发现·待核验（Google News 跳转链接，非原文直链）"
+    },
+    {
+      "title": "鸿蒙版淘宝闪购新版上线：“天天红包”等福利齐备，购物、支付体验大焕新 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuSk5URVU0VTdRY1VXYUdfX1NqMWFXRGdQMDVuWjBjRmotRjdic2hzMzA3dzA1blRvWmtacllvLUxUbGc2bU5DWFV6OTdZRkZjN0dvbHZLUWZnNTZNZlE?oc=5",
+      "publishedAt": "2026-01-05",
+      "summary": "鸿蒙版淘宝闪购新版上线：“天天红包”等福利齐备，购物、支付体验大焕新 &nbsp;&nbsp; CSDN",
+      "source": "CSDN",
+      "platform": "淘宝",
+      "query": "淘宝 App 版本更新 新功能 搜索 推荐 商品详情 2026",
+      "actionType": "App/产品功能",
+      "sourceType": "公开检索",
       "status": "自动发现·待核验（Google News 跳转链接，非原文直链）"
     },
     {
